@@ -1,12 +1,12 @@
 # Synthetic test document API examples for Python: generate test ID documents for KYC QA
 
-[![Sign in with GitHub to get a free API key](https://img.shields.io/badge/Free%20API%20key-Sign%20in%20with%20GitHub%20%E2%86%92-155737?style=for-the-badge&logo=github&logoColor=white)](https://veristack.id/api/v1/auth/github?source=gh-synth-py&next=/account)
-
-**[Click here to sign in with GitHub and get your free API key →](https://veristack.id/api/v1/auth/github?source=gh-synth-py&next=/account)**
-
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
 [![API docs](https://img.shields.io/badge/docs-veristack.id-155737)](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-python&utm_content=badge#synthetic)
+
+[![Sign in with GitHub to get a free API key](https://img.shields.io/badge/Free%20API%20key-Sign%20in%20with%20GitHub%20%E2%86%92-155737?style=for-the-badge&logo=github&logoColor=white)](https://veristack.id/api/v1/auth/github?source=gh-synth-py&next=/account)
+
+**[Click here to sign in with GitHub and get your free API key →](https://veristack.id/api/v1/auth/github?source=gh-synth-py&next=/account)**
 
 Runnable Python examples and a browser demo for the [Veristack synthetic document generation API](https://veristack.id/apis/synthetic-document-generation?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-python&utm_content=intro). Generate clearly fictional, watermarked test documents (passports, ID cards, driver's licenses and more) from templates, so you can build and QA identity verification flows without real personal data. Python 3.9+, only `requests`.
 
