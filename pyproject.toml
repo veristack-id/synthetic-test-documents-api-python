@@ -18,8 +18,8 @@ classifiers = [
 [project.urls]
 Homepage = "https://veristack.id/apis/synthetic-document-generation"
 Documentation = "https://veristack.id/docs"
-Repository = "https://github.com/veristack-ai/synthetic-test-documents-api-python"
-Issues = "https://github.com/veristack-ai/synthetic-test-documents-api-python/issues"
+Repository = "https://github.com/veristack-id/synthetic-test-documents-api-python"
+Issues = "https://github.com/veristack-id/synthetic-test-documents-api-python/issues"
 
 [build-system]
 requires = ["setuptools>=61"]
