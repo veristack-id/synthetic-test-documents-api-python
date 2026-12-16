@@ -1,12 +1,11 @@
 # Synthetic test ID document API client for Python: generate fake IDs and passports for KYC and QA automation
 
+[![CI](https://github.com/veristack-id/synthetic-test-documents-api-python/actions/workflows/ci.yml/badge.svg)](https://github.com/veristack-id/synthetic-test-documents-api-python/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
 [![API docs](https://img.shields.io/badge/docs-veristack.id-155737)](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-python&utm_content=badge#synthetic)
 
 [![Sign in with GitHub to get a free API key](https://img.shields.io/badge/Free%20API%20key-Sign%20in%20with%20GitHub%20%E2%86%92-155737?style=for-the-badge&logo=github&logoColor=white)](https://veristack.id/api/v1/auth/github?source=gh-synth-py&next=/account)
-
-**New to Veristack?** [Sign in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-synth-py&next=/account) and your API key and free starting balance are ready in your account.
 
 Python 3.9+ client and runnable scripts for the [Veristack synthetic document generation API](https://veristack.id/apis/synthetic-document-generation?utm_source=github&utm_medium=readme&utm_campaign=synthetic-test-documents-api-python&utm_content=intro), built on `requests`. Browse templates, call `generate()` for a clearly fictional, watermarked preview, poll it with `wait_for_job()` and `finalize()` the file you want. Use it to feed passports, ID cards and driver's licenses into your identity verification flows and pytest suites without real personal data. A local browser demo is included.
 
@@ -65,7 +64,7 @@ template (required fields, select options, image format), so you don't pay for a
 
 ## Browser demo
 
-The demo runs with your own key. If you do not have one yet, you can [get a free API key by signing in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-synth-py&next=/account).
+The demo runs with your own API key, read from `.env`.
 
 ```bash
 python web/server.py      # http://localhost:3043
